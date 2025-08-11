@@ -1,0 +1,21 @@
+void main() {
+ 
+  stdin.write("Enter first number: ");
+  double num1 = double.parse(stdin.readLineSync()!);
+
+  
+  stdin.write("Enter second number: ");
+  double num2 = double.parse(stdin.readLineSync()!);
+
+ 
+  double sum = num1 + num2;
+  double difference = num1 - num2;
+  double product = num1 * num2;
+  double quotient = num1 / num2;
+
+  print("\nResults:");
+  print("$num1 + $num2 = $sum");
+  print("$num1 - $num2 = $difference");
+  print("$num1 * $num2 = $product");
+  print("$num1 / $num2 = $quotient");
+}
